@@ -1,5 +1,5 @@
 |Picture|ID|Name|Temperature|Rainfall|Spawn Chance|Root Height|Height Variation|Types|Class|
-|---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|
+|----------|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---|
 ||0  |Ocean                   |0.5        |0.5       |0.1         |-1.0       |0.1             |OCEAN                                         |biomesoplenty.common.biome.overridden.BiomeGenBOPOcean                                |
 ||1  |Plains                  |0.8        |0.4       |0.1         |0.125      |0.05            |PLAINS                                        |biomesoplenty.common.biome.overridden.BiomeGenBOPPlains                               |
 ||2  |Desert                  |2.0        |0.0       |0.1         |0.125      |0.05            |HOT, DRY, SANDY                               |biomesoplenty.common.biome.overridden.BiomeGenBOPDesert                               |
