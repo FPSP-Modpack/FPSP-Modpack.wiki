@@ -256,4 +256,4 @@
 ||253|Purple Maple Forest     |0.8        |0.9       |0.1         |0.1        |0.2             |FOREST                                        |stevekung.mods.moreplanets.planets.fronos.worldgen.biome.BiomeGenPurpleMapleForest    |
 ||254|Sirius B                |0.5        |0.0       |0.1         |0.1        |0.2             |HOT, SPARSE, DRY, SPOOKY, DEAD                |stevekung.mods.moreplanets.planets.siriusb.worldgen.BiomeGenBaseSiriusB               |
 ||255|TCetiE                  |1.16       |0.0       |0.1         |0.1        |0.2             |COLD, DRY, SPOOKY, DEAD                       |galaxyspace.TCetiSystem.planets.tcetiE.world.biome.BiomeGenTCetiE                     |
-|_________________________|_|_|_|_|_|_|_|_|_|
+|______________________________|_|_|_|_|_|_|_|_|_|
